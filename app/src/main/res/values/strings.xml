@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DeepWork Blocker</string>
+    <string name="accessibility_service_label">DeepWork Focus Guard</string>
+    <string name="accessibility_service_description">Detects Instagram Reels, YouTube Shorts, and restricted distraction apps so DeepWork Blocker can enforce your daily focus quota while keeping regular work and study features accessible.</string>
+</resources>
